@@ -18,11 +18,11 @@ SQL Server ve C# Windows Forms kullanılarak geliştirilmiş masa, adisyon ve ra
 - **Veritabanı Diyagramı:** ![Veritabanı Diyagramı](diyagram.png)
 - **CRUD Saklı Yordamları:** ![CRUD Saklı Yordamları](crud-islemleri.png)
 - **Trigger ve İndeksler:** ![Trigger ve İndeksler](trigger-index.png)
-- **Stored Procedure Çalıştırma:** ![SP Çalıştırma](sp-calistirma.png)
+- **Stored Procedure Çalıştırma:** ![SP Çalıştırma](sp-calıstırma.png)
 - **Özel Sorgular ve Raporlar:** ![Özel Sorgular](ozel-sorgular.png)
 
 ### Windows Forms Uygulaması
-- **Ana Form ve Adisyon Ekranı:** ![Ana Form Ekranı](form-ekrani.png)
+- **Ana Form ve Adisyon Ekranı:** ![Ana Form Ekranı](form-ekranı.png)
 - **Sipariş Ekleme:** ![Sipariş Ekleme](siparis-ekleme.png)
 - **Hesap Kapatma:** ![Hesap Kapatma](hesap-kapatma.png)
 
